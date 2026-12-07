@@ -1,6 +1,6 @@
 #!/bin/sh
 
-P2AVER="1.1.6"
+P2AVER="1.1.7"
 
 FILE="$1"
 
@@ -246,7 +246,7 @@ if [ -z "$icon_found" ]; then
 	if [ -n "$ICON" ]; then
 		cp "$ICON" ./
 	else
-		_use_online_downloader "https://portable-linux-apps.github.io/icons/$APP.png" "$ICON_ENTRY.png" 2>/dev/null || printf '\x89PNG\r\n\x1a\n' > "$ICON_ENTRY.png"
+		_use_online_downloader "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/refs/heads/main/icons/$APP.png" "$ICON_ENTRY.png" 2>/dev/null || printf '\x89PNG\r\n\x1a\n' > "$ICON_ENTRY.png"
 	fi
 fi
 
